@@ -6,7 +6,7 @@ A simple chatbot built with Spring Boot and Spring AI using Ollama.
 
 - Java 25/21/17 (Just that these are the stable versions, I have used 25, the newest that comes with LTS version)  
 - Maven
-- Ollama with llama3.2 model // You can use your own model too
+- Ollama with llama3.2 model // You can use your own model too. 
 I have restricted myself with Ollama as it wont cost me a peny, We can do the same using OpenAI API, other service providers too, but that requires you to have tokens.
 
 ## Setup
@@ -26,7 +26,7 @@ mvn spring-boot:run
 
 - Web UI: http://localhost:8080 
 - API: POST /api/chat with message in request body
-  Basic UI has be added to resource folder which will be mostly removed and added in a separate frontend part coming forth
+- Basic UI has be added to resource folder which will be mostly removed and added in a separate frontend part coming forth
 
 ## Configuration
 
